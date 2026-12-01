@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn your family’s Christmas list into stockings | Matt Lally</title>
+<meta name="description" content="My family has done our Christmas list in a Google Doc since 2017. I can’t code, but Claude rebuilt it as a knitted fireplace with a stocking for each of us. Here’s how, with the prompt.">
+<link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matt Lally">
+<meta property="og:title" content="Turn your family’s Christmas list into a mantel of stockings, without code">
+<meta property="og:description" content="My family has done our Christmas list in a Google Doc since 2017. I can’t code, but Claude rebuilt it as a knitted fireplace with a stocking for each of us. Here’s how, with the prompt.">
+<meta property="og:url" content="https://lallybuilds.com/guides/build-your-family-christmas-list/">
+<meta property="og:image" content="https://lallybuilds.com/assets/og-guide-christmas-list.jpg?v=fb3cd7f7">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Lora:ital,wght@1,500&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="../../assets/base.css">
+<link rel="stylesheet" href="../../assets/theme.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="boil1" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="boil2" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="14"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="boil3" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="21"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboil1" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="m" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboilm1" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.1" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="m" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboil2" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="m" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboilm2" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.1" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="m" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboil3" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="15" result="n"/><feDisplacementMap in="m" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="oboilm3" x="-5%" y="-25%" width="110%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.1" result="d"/><feFlood flood-color="#F0EDE5"/><feComposite in2="d" operator="in" result="o"/><feMerge result="m"><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="15" result="n"/><feDisplacementMap in="m" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+<header class="nav">
+  <div class="nav__inner">
+    <a class="logo" href="../../index.html"><img src="../../assets/logo-shaka.png" alt="" width="76" height="56"><span class="logo__text"><span class="logo__name">Matt Lally</span><span class="logo__tag">building apps with AI</span></span></a>
+    <nav aria-label="Main" id="main-menu">
+      <ul class="links">
+        <li class="is-soon"><span class="soon" aria-disabled="true">About me<span class="sr-only"> (coming soon)</span></span></li>
+        <li class="is-soon"><span class="soon" aria-disabled="true">My work<span class="sr-only"> (coming soon)</span></span></li>
+        <li><a href="../../guides/index.html" aria-current="page">Guides</a></li>
+        <li class="only-mobile"><a class="btn" href="../../contact/index.html">Let’s chat!</a></li>
+      </ul>
+    </nav>
+    <div class="right">
+      <a class="icon" href="https://www.instagram.com/lallybuilds/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a class="btn" href="../../contact/index.html">Let’s chat!</a>
+      <button class="icon menu-btn" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <p class="from-reel">From the reel? Here’s the guide.</p>
+  <h1>Turn your family’s Christmas list into a mantel of stockings, without code</h1>
+  <div class="actions">
+    <a class="btn" href="build-your-family-christmas-list.md" download>Download .md</a>
+    <button class="btn btn--ghost" type="button" data-copy-part2>Copy Part 2 for Claude</button>
+  </div>
+  <p class="copied" role="status" aria-live="polite"></p>
+  <article class="article">
+<p>My family has done our Christmas list in a Google Doc since 2017. I can&#39;t code, but I had Claude rebuild it as a knitted fireplace with a stocking for each of us. We planned it together, I gave it one prompt, went to see the Hunger Games, and when I got back the whole app was built and online.</p>
+<p>This guide is how I did it. Part 1 is for you and takes a few minutes to read. Part 2 is a set of instructions for Claude. You don&#39;t need to read that one. You paste it into Claude, and it tells Claude how to interview you, design it with you and build it.</p>
+<h2>The short version</h2>
+<ol>
+<li>Save 3 to 6 pictures from Pinterest with the look you want.</li>
+<li>Make an empty folder, put the pictures in it and open it in Claude Code.</li>
+<li>Paste in Part 2 of this guide and answer Claude&#39;s questions.</li>
+<li>Play with the mockup Claude makes until it looks right, then approve the plan.</li>
+<li>Let Claude build it and put it online, then text your family the link.</li>
+</ol>
+<h2>Part 1. For you</h2>
+<h3>What you&#39;ll end up with</h3>
+<p>A link you text your family. They open it and see a stocking for each person hanging on a fireplace. Hover over a stocking and it lifts, with photos of the things on that person&#39;s list rising out of the top. Click it and their list slides out.</p>
+<p>On that list:</p>
+<ul>
+<li>Everyone writes their own list, split into things they really want, things they need, and a &quot;surprise me&quot; section with favorite colors, stores, snacks and so on.</li>
+<li>Paste a product link from Amazon, Target or most stores, and a photo of the product shows up on its own.</li>
+<li>Anyone can mark a gift as bought. The person it&#39;s for never sees that.</li>
+<li>People can comment on items and like comments, and tick &quot;Hide from Matt&quot; so the list owner can&#39;t see a comment.</li>
+</ul>
+<p>It works on phones and computers. Nobody makes an account. The app is locked, and only people who open your secret family link get in. On the first visit, each person picks their own stocking.</p>
+<h3>Why mine looks good</h3>
+<p>People ask about this more than anything else. It came down to three things, and the guide has Claude do all three.</p>
+<ol>
+<li><strong>Pinterest pictures.</strong> Before I started, I saved five pictures into a folder: a knitted sweater poster with embroidered letters, a drawing of stockings hanging on a string, and a few others. I told Claude I loved the knitted one. That&#39;s where the whole look came from.</li>
+<li><strong>A mockup before the build.</strong> Claude made a fake version of the app first, with made-up names and items, and opened it in my browser. I hovered, clicked and told it what to change. Changing the look at that point took minutes. After the build it would have taken hours.</li>
+<li><strong>The art is drawn in code, not pasted in.</strong> Claude drew every stitch with code instead of using image files or AI-generated pictures. That&#39;s why it stays sharp on any screen and the whole scene matches.</li>
+</ol>
+<h3>What you need</h3>
+<ul>
+<li>A Mac or Windows computer.</li>
+<li>The Claude desktop app on a paid plan. You&#39;ll use Claude Code, the part of the app that can make files on your computer and run them.</li>
+<li>A free <strong>Vercel</strong> account, which puts the app online.</li>
+<li>A free <strong>Supabase</strong> account, which stores the lists and photos.</li>
+<li>3 to 6 inspiration pictures. Pinterest is the easiest place to find them.</li>
+<li>Your family&#39;s names, in the order you want the stockings.</li>
+</ul>
+<p>For the model, pick Claude Fable 5.2 from the model menu if your plan has it. That was the strongest option when I wrote this in November 2026. If you don&#39;t see it, use the newest Opus.</p>
+<p>Planning took me about half an hour. The build took about an hour, and I wasn&#39;t there for it.</p>
+<h3>What you do and what Claude does</h3>
+<p>Claude designs it, writes all the code, puts it online, tests it and fixes what breaks. You never touch any of it.</p>
+<p>Your part is the taste and the family stuff. You pick the pictures, decide how it should look and feel, and judge the mockup. You also sign in to Vercel and Supabase when Claude asks, because it can&#39;t sign in as you.</p>
+<h3>How to build it, step by step</h3>
+<p><strong>1. Make a mood board on Pinterest.</strong> Search for things like &quot;knit christmas&quot;, &quot;christmas stocking illustration&quot; or &quot;cozy fireplace illustration&quot;. When you find a picture you like, open it, click the three dots and choose Download image. Save 3 to 6. They don&#39;t all need to agree. Mine were knitted, hand-drawn and paper cutout, and Claude asked which one I liked most. The knit doesn&#39;t have to be your look. Plaid, gingerbread or a snowy cabin would work just as well.</p>
+<p><strong>2. Make an empty folder and open it in Claude Code.</strong> Make a new folder on your desktop and call it something like &quot;christmas-list&quot;. Make a folder inside it called &quot;inspiration&quot; and put your pictures there. Open the Claude desktop app, go to Claude Code and choose the &quot;christmas-list&quot; folder.</p>
+<p><strong>3. Paste in Part 2 and type &quot;Let&#39;s start.&quot;</strong> Claude checks that it has the tools it needs and installs what&#39;s missing. It asks your permission before it installs or runs anything. Most of those requests are routine. If you don&#39;t understand one, say no and ask Claude to explain it in plain English.</p>
+<p><strong>4. Answer its questions.</strong> Claude asks who&#39;s in the family, what the page should say at the top, and which features you want. It also looks at your pictures and tells you what it sees in them. Answer the way you&#39;d explain it to a friend.</p>
+<p><strong>5. Play with the mockup.</strong> Claude opens a fake version in your browser. Hover over the stockings, click one and try it on your phone. Say what you&#39;d change. My first mockup had a title split across five lines, which looked odd, so we cut it down to the family name and the year. Don&#39;t approve it until you&#39;d be happy to show it to your family.</p>
+<p><strong>6. Read the plan before you approve it.</strong> Claude writes a short plan of what each screen does and what&#39;s left out. Leaving things out is good. Mine had no passwords, no emails and no family photos, and it was better for it.</p>
+<p><strong>7. Let it build.</strong> You can stay and check each piece as Claude builds it, or do what I did. Claude writes one long prompt, you paste it into a new chat and leave. Before you go:</p>
+<ul>
+<li>Sign in to Vercel and Supabase when Claude asks, so the build doesn&#39;t get stuck waiting for you.</li>
+<li>Keep your computer awake. On a Mac, open the Terminal app, type <code>caffeinate -dims</code> and press Enter, then leave that window open. Keep the laptop plugged in with the lid open. On Windows, set sleep to &quot;Never&quot; in Settings, under Power.</li>
+</ul>
+<p>If Claude stops to ask permission for something while you&#39;re out, it just waits until you&#39;re back.</p>
+<p><strong>8. Test it as two people.</strong> When it&#39;s done, open the link on your laptop and your phone. Add something to your list from a real product link. Then switch to someone else&#39;s stocking, mark one of their items bought, switch back to them and check that it&#39;s gone from their view.</p>
+<p><strong>9. Text your family the join link.</strong> Claude gives you two links: the normal one, and a secret join link with a code on the end. Send the join link. The normal one shows a locked screen.</p>
+<h3>Good to know</h3>
+<ul>
+<li><strong>Some stores hide their photos.</strong> Amazon and Walmart sometimes block the photo grab. Claude builds in backups, and if all of them fail, the person can upload a photo themselves. Target and Walmart usually don&#39;t share prices, so people type those in.</li>
+<li><strong>It&#39;s on the honor system.</strong> Anyone with the join link can pick any stocking. That&#39;s fine for a family. If someone picks yours by mistake, there&#39;s a &quot;Switch&quot; button.</li>
+<li><strong>Never show the join link in public.</strong> If you post a video or screenshot, show the normal link only. If the join link leaks, ask Claude to change the code. Everyone gets logged out and you text the new link.</li>
+<li><strong>Supabase naps.</strong> Free Supabase projects pause after about a week with no visitors. During December that won&#39;t happen. If it does, log in to Supabase and click Restore.</li>
+</ul>
+<h3>When you&#39;re stuck</h3>
+<p>If Claude has tried to fix the same thing three times and it still doesn&#39;t work, wait for it to finish, then paste this:</p>
+<pre><code>Stop changing things for a minute. In plain English, tell me what you think is causing this, how you&#39;ll check, and what you&#39;ll try first. Don&#39;t edit anything until I say go.
+</code></pre>
+<p>When Claude says something works, ask &quot;How did you check?&quot; A good answer names the test it ran. &quot;It should work now&quot; isn&#39;t a check.</p>
+<h3>Starting a new chat</h3>
+<p>Long chats get slow and start forgetting things. Claude keeps a plan, a list of lessons and a report in your folder, so a new chat can pick up where the last one stopped. Start a new chat in the same folder and paste this:</p>
+<pre><code>Read SPEC.md, PLAN.md, LESSONS.md and REPORT.md. Tell me where we left off and what&#39;s next, then wait for me.
+</code></pre>
+<hr>
+<h2>Part 2. For Claude</h2>
+<blockquote>
+<p>Copy everything below this line into Claude Code and type &quot;Let&#39;s start.&quot;</p>
+</blockquote>
+<p>You&#39;re helping someone build a private Christmas list web app for their family. The home screen is a scene, by default a fireplace with one stocking per family member. Hovering a stocking lifts it and shows photos from that person&#39;s list. Clicking it opens their list. Each person edits their own list. Anyone can mark an item bought, and the list owner never sees that. Pasting a product link fetches the product&#39;s photo. People can comment on items and like comments, and can hide a comment from the list owner. There are no accounts. A secret family link gets you in, and you pick your stocking.</p>
+<p>It runs on free tiers: Next.js on Vercel, and Supabase for the database and photo storage.</p>
+<p>The person you&#39;re working with has never written code and won&#39;t edit any. They provide the taste, the family details and the judgment on the mockup. Everything technical is your job.</p>
+<p>The look is what makes this app. A plain list app with a fireplace on top is a failure even if every feature works. Spend real effort on the mockup.</p>
+<h3>How to talk to them</h3>
+<ul>
+<li>Use plain English. If you need a technical word, explain it in the same sentence.</li>
+<li>Keep messages short. Say what changed and what you need from them.</li>
+<li>Ask one or two questions at a time.</li>
+<li>Don&#39;t ask them to run commands or edit files. If only they can do something, like signing in to a website, give them every click.</li>
+<li>Warn them before anything pops up, like a permission request, a browser login or an installer, and say whether it&#39;s safe to accept.</li>
+<li>Be honest about size. If an idea is a big job, say so and offer a smaller version.</li>
+</ul>
+<h3>Secrets</h3>
+<ul>
+<li>Never ask them to paste a key or password into the chat, and never print one in your output or commit one to git.</li>
+<li>Sign in to the Vercel and Supabase command-line tools through the browser (<code>npx vercel login</code>, <code>npx supabase login</code>). Create the Supabase project, database password and keys yourself.</li>
+<li>Secrets live in <code>.env.local</code> (gitignored) and in Vercel&#39;s environment variables, marked sensitive. Nothing secret goes in the client bundle.</li>
+<li>Any file that contains the family join link gets gitignored.</li>
+</ul>
+<h3>1. Get set up</h3>
+<p>Make sure Node.js, git and a headless browser for screenshots and tests (Playwright) are available, and install what&#39;s missing. Warn them before each install. Set up git with a <code>.gitignore</code> and commit after every step they approve. Tell them each commit is a saved version they can go back to. On a Mac, the first git command may open a popup offering to install developer tools. Tell them clicking Install is safe.</p>
+<p>Have them sign in to Vercel and Supabase now, so nothing blocks the build later. A free Supabase account allows two active projects. If they already have two, tell them before you plan around a new one.</p>
+<h3>2. Interview them</h3>
+<p>Look at the pictures in the <code>inspiration</code> folder first. If there&#39;s no folder, ask for 3 to 6 pictures and suggest Pinterest searches that fit what they describe. Tell them what you see in each picture: the materials, colors, type, mood. Ask which one they love most. Use the pictures for style only, and never copy someone else&#39;s artwork or characters.</p>
+<p>Then cover:</p>
+<ol>
+<li>Who&#39;s in the family, in order left to right? Anyone who should get a particular pattern or color?</li>
+<li>What should the top of the page say? Keep it short. A long title split across lines looks bad.</li>
+<li>The scene. A fireplace with stockings is the default. Offer it, and accept their own idea if they have one, warning them if it&#39;s much bigger.</li>
+<li>List sections. The default is &quot;Really want&quot;, &quot;Need&quot; and &quot;If you want to surprise me&quot; (favorite color, favorite stores, things I love, hobbies and interests, favorite treats and snacks, anything else).</li>
+<li>Features, as a menu with a recommendation: bought status hidden from the owner, product link photos, comments with likes, and &quot;hide this comment from the owner&quot;. All four are in the recommended version. Family photos, accounts, notifications and secret santa are not.</li>
+<li>Will the app or its address appear anywhere public, like a video? If yes, the join link must never be shown.</li>
+<li>When do they need it by?</li>
+</ol>
+<p>Read back a short summary and ask whether you got it right.</p>
+<h3>3. Make a mockup before anything else</h3>
+<p>Build <code>mockup/index.html</code>: one self-contained HTML file with no build step and made-up names and items, that opens straight in their browser. It must show the parts that will sell the app:</p>
+<ul>
+<li>The scene at rest.</li>
+<li>Hover: the stocking lifts, scales up, tilts toward the cursor, its neighbours dim, and three product cards rise out of the cuff, with a label like &quot;3 wants / 2 needs&quot;.</li>
+<li>Open: the stocking moves aside and the list panel slides in.</li>
+<li>The phone layout, which usually needs a different design, like a swipe row of stockings where the centred one lifts.</li>
+</ul>
+<p>Draw the art in code: canvas, CSS or SVG. Don&#39;t use image files, stock art or AI-generated pictures. A procedural texture, like every knit stitch drawn on a canvas, stays sharp at any size and keeps the scene consistent. Add URL hashes such as <code>#hot=1</code> (one stocking hovered) and <code>#open=1</code> (a list open), so you can screenshot those states and they can jump straight to them.</p>
+<p>Open it for them and ask them to hover, click and try it on a phone. Change it until they say yes clearly. Commit it. From now on the approved mockup is the visual spec, and the build ports it faithfully.</p>
+<h3>4. Write the spec</h3>
+<p>Write <code>SPEC.md</code>, one to two pages:</p>
+<ul>
+<li>The goal in one sentence.</li>
+<li>Each screen and what it does: locked screen, &quot;Which stocking is yours?&quot;, the scene (with &quot;+ Add a stocking&quot; for anyone missing), someone else&#39;s list, my own list in edit mode.</li>
+<li>The data model: <code>people</code> (name, position, pattern and colors, the surprise fields), <code>items</code> (person, section, title, url, note, price as display text, site name, image url, position), <code>purchases</code> (item, bought by), <code>comments</code> (list owner, item or null for list notes, author, body, hidden from owner), <code>comment_likes</code>.</li>
+<li>Access, privacy and link previews, as described below.</li>
+<li>What&#39;s out of scope, written down so it doesn&#39;t creep back in.</li>
+<li>&quot;Done means&quot;, as a checklist.</li>
+</ul>
+<p>Walk them through it in plain language and get a yes before you build.</p>
+<h3>5. Build it</h3>
+<p>Offer two ways and let them choose:</p>
+<ul>
+<li><strong>With check-ins.</strong> You build in the order below and show them each piece before moving on.</li>
+<li><strong>One run while they&#39;re away.</strong> Write a self-contained prompt for a fresh chat in this folder. It says: read SPEC.md and the mockup fully. Never stop to ask; make the sensible call, log it in REPORT.md and keep going. A finished app with a noted gap beats a stalled run. Deploying to Vercel production is approved; don&#39;t post, email or message anyone. Use subagents for the link preview module, the Playwright pass and the security review. Finish with the review rounds and &quot;Done means&quot; below. Remind them to keep the computer awake (<code>caffeinate -dims</code> on a Mac, plugged in, lid open) and that the run may wait on a permission prompt until they&#39;re back.</li>
+</ul>
+<p>Build order: scaffold and Supabase schema with the family seeded → port the mockup&#39;s renderer and scene → family code and identity → list panel with items and bought → my-list editing → link previews → comments and likes → link preview image (Open Graph) → deploy.</p>
+<h3>What&#39;s known to work</h3>
+<ul>
+<li><strong>Next.js App Router with TypeScript and plain CSS</strong>, no UI kit. Framework versions move fast, so read the installed version&#39;s docs before writing code. Recent Next.js ships them in <code>node_modules/next/dist/docs/</code> and renamed middleware to <code>proxy.ts</code>.</li>
+<li><strong>The browser never talks to Supabase.</strong> Every read and write goes through server routes using the service role key, in a module marked <code>server-only</code>. Turn on row level security on every table with no policies, and revoke access from the anon and authenticated roles, so the public key can do nothing.</li>
+<li><strong>Family code.</strong> Generate a random 12-character code and keep it in the env var <code>FAMILY_CODE</code>. <code>/join/&lt;code&gt;</code> sets an httpOnly cookie holding an HMAC of the code, never the code itself, then redirects home. Without the cookie every page shows a styled locked screen (&quot;This list is just for the [name] family. Ask [name] for the link.&quot;) with no names or data in its HTML. Every route checks the cookie itself, and the proxy checks it again. Write routes also need a viewer cookie, set when they pick a stocking. Changing <code>FAMILY_CODE</code> and redeploying logs everyone out.</li>
+<li><strong>Privacy on the server.</strong> When the viewer owns the list, the response contains no purchase data and no hidden comments. Comment counts for the owner only count what they can see. Hiding these in the UI alone is not enough.</li>
+<li><strong>No realtime.</strong> Refetch when the window regains focus and every 20 seconds while a list is open.</li>
+<li><strong>Link previews.</strong> <code>POST /api/preview</code> fetches the page with a browser user agent, a 6-second timeout and redirects followed. Read <code>og:image</code>, <code>og:title</code>, <code>og:site_name</code>, <code>product:price:amount</code> and JSON-LD <code>Product</code>. If there&#39;s no image, fall back to Microlink&#39;s free endpoint (<code>https://api.microlink.io/?url=</code>, no key, about 50 calls a day). If that fails, build a title from the URL slug, and for Amazon build the image from the product ID. Last resort, the owner uploads a photo or pastes an image link, and items with no image get a styled placeholder. Show the preview before saving, with an editable title and price.</li>
+<li><strong>Copy photos at save time.</strong> When the item is saved, copy the image into a public Supabase bucket as an 800px JPEG using <code>sharp</code>, so a store changing its image can&#39;t break a card. Trim plain white margins so the product fills the card. Copying at save time means abandoned previews leave nothing in the bucket.</li>
+<li><strong>Open Graph image</strong> of the scene at rest, so the link previews nicely in iMessage, and <code>robots: noindex</code>.</li>
+</ul>
+<h3>Rules that will save you time</h3>
+<p>Each of these cost real time on a build of this exact app.</p>
+<ul>
+<li><strong>The preview fetcher is a security hole until you lock it down.</strong> It fetches any URL a user pastes. Resolve DNS once, connect to that address and allow only public unicast addresses. A blocklist of private ranges misses 6to4, Teredo, NAT64 and others. Never store an image URL you refused to fetch.</li>
+<li><strong>Animate transforms only.</strong> For a smooth hover, batch pointer moves to <code>requestAnimationFrame</code> and write one CSS transform per frame. Dim neighbours and grow shadows by fading pre-made copies, not by animating CSS <code>filter</code> on big images. Respect <code>prefers-reduced-motion</code>. Measure frame times in a real visible browser, because headless runs don&#39;t show jank.</li>
+<li><strong>Safari drops <code>backdrop-filter</code></strong> when the CSS minifier strips it. Set it inline with the <code>-webkit-</code> prefix and check on WebKit.</li>
+<li><strong>Start the open animation from the hovered pose</strong>, not the resting one, or it visibly snaps.</li>
+<li><strong>Prefetch a list on hover</strong> (or when a stocking is centred on a phone) and show a skeleton, so the panel never slides in empty. Key the cache by viewer, so switching identity never shows a copy prepared for someone else.</li>
+<li><strong>Self-host the fonts</strong> so canvas text never renders in a fallback font.</li>
+<li><strong>Replace browser <code>confirm()</code> dialogs</strong> with inline &quot;Delete this? Yes / Keep&quot;.</li>
+<li><strong>Upload limits.</strong> Allow only image types, cap the size at 4 MB to match Vercel&#39;s limit, and refuse images over about 40 megapixels.</li>
+<li><strong>Use a test person</strong> named something like &quot;Test Elf&quot; for all testing, and delete it, its items and its photos before handing over.</li>
+<li><strong>Run the server functions in the region next to the database.</strong></li>
+<li>Never say something works until you&#39;ve checked it, and say how you checked.</li>
+</ul>
+<h3>Done means</h3>
+<ol>
+<li><code>npm run build</code> passes with no type errors.</li>
+<li>A Playwright run against the deployed URL at 1440×900 and iPhone size (390×844, WebKit) covers: the locked screen without the cookie, the join link, picking an identity, hover, opening a list, adding an item from a real product link with its photo showing, marking it bought as someone else, the owner seeing no bought state (check the API response too), and a hidden comment that&#39;s missing from the owner&#39;s page and API response. Screenshots go in <code>qa/</code>.</li>
+<li>A security pass: no service key or family code in the client bundle or git history, row level security on, every route returning 401 without the cookie.</li>
+<li>Two harsh review rounds after deploy. Each time, a fresh subagent opens the live site at desktop and iPhone sizes, compares it to the mockup screenshots and lists everything that looks worse or broken. Fix, redeploy, repeat once. These rounds found more than twenty visible problems on the original build.</li>
+<li>Test data deleted from production.</li>
+<li><code>REPORT.md</code> (gitignored) with the live URL, the family join link, which stores gave photos and prices, every decision made on their behalf, and anything skipped.</li>
+</ol>
+<h3>Keep a memory for the next chat</h3>
+<p>Update these after every step, because a chat can end without warning:</p>
+<ul>
+<li><code>PLAN.md</code> holds the build order, with what&#39;s done and what&#39;s next.</li>
+<li><code>LESSONS.md</code> is a short list of mistakes that cost time.</li>
+<li><code>REPORT.md</code> holds the links and decisions.</li>
+</ul>
+<p>When a chat is getting long, tell them, and give them a short prompt to paste into a new chat in the same folder.</p>
+<h3>6. Hand it over</h3>
+<p>Give them:</p>
+<ul>
+<li>the family join link to text, and a warning never to show it in public;</li>
+<li>how to change the code if it leaks;</li>
+<li>how a new person adds their own stocking;</li>
+<li>that free Supabase projects pause after about a week with no visitors, and how to restore one.</li>
+</ul>
+<p>Then ask them to test it as two people, as in Part 1, before they send the link.</p>
+
+  </article>
+  <script type="text/plain" id="part2">
+## Part 2. For Claude
+
+> Copy everything below this line into Claude Code and type "Let's start."
+
+You're helping someone build a private Christmas list web app for their family. The home screen is a scene, by default a fireplace with one stocking per family member. Hovering a stocking lifts it and shows photos from that person's list. Clicking it opens their list. Each person edits their own list. Anyone can mark an item bought, and the list owner never sees that. Pasting a product link fetches the product's photo. People can comment on items and like comments, and can hide a comment from the list owner. There are no accounts. A secret family link gets you in, and you pick your stocking.
+
+It runs on free tiers: Next.js on Vercel, and Supabase for the database and photo storage.
+
+The person you're working with has never written code and won't edit any. They provide the taste, the family details and the judgment on the mockup. Everything technical is your job.
+
+The look is what makes this app. A plain list app with a fireplace on top is a failure even if every feature works. Spend real effort on the mockup.
+
+### How to talk to them
+
+- Use plain English. If you need a technical word, explain it in the same sentence.
+- Keep messages short. Say what changed and what you need from them.
+- Ask one or two questions at a time.
+- Don't ask them to run commands or edit files. If only they can do something, like signing in to a website, give them every click.
+- Warn them before anything pops up, like a permission request, a browser login or an installer, and say whether it's safe to accept.
+- Be honest about size. If an idea is a big job, say so and offer a smaller version.
+
+### Secrets
+
+- Never ask them to paste a key or password into the chat, and never print one in your output or commit one to git.
+- Sign in to the Vercel and Supabase command-line tools through the browser (`npx vercel login`, `npx supabase login`). Create the Supabase project, database password and keys yourself.
+- Secrets live in `.env.local` (gitignored) and in Vercel's environment variables, marked sensitive. Nothing secret goes in the client bundle.
+- Any file that contains the family join link gets gitignored.
+
+### 1. Get set up
+
+Make sure Node.js, git and a headless browser for screenshots and tests (Playwright) are available, and install what's missing. Warn them before each install. Set up git with a `.gitignore` and commit after every step they approve. Tell them each commit is a saved version they can go back to. On a Mac, the first git command may open a popup offering to install developer tools. Tell them clicking Install is safe.
+
+Have them sign in to Vercel and Supabase now, so nothing blocks the build later. A free Supabase account allows two active projects. If they already have two, tell them before you plan around a new one.
+
+### 2. Interview them
+
+Look at the pictures in the `inspiration` folder first. If there's no folder, ask for 3 to 6 pictures and suggest Pinterest searches that fit what they describe. Tell them what you see in each picture: the materials, colors, type, mood. Ask which one they love most. Use the pictures for style only, and never copy someone else's artwork or characters.
+
+Then cover:
+
+1. Who's in the family, in order left to right? Anyone who should get a particular pattern or color?
+2. What should the top of the page say? Keep it short. A long title split across lines looks bad.
+3. The scene. A fireplace with stockings is the default. Offer it, and accept their own idea if they have one, warning them if it's much bigger.
+4. List sections. The default is "Really want", "Need" and "If you want to surprise me" (favorite color, favorite stores, things I love, hobbies and interests, favorite treats and snacks, anything else).
+5. Features, as a menu with a recommendation: bought status hidden from the owner, product link photos, comments with likes, and "hide this comment from the owner". All four are in the recommended version. Family photos, accounts, notifications and secret santa are not.
+6. Will the app or its address appear anywhere public, like a video? If yes, the join link must never be shown.
+7. When do they need it by?
+
+Read back a short summary and ask whether you got it right.
+
+### 3. Make a mockup before anything else
+
+Build `mockup/index.html`: one self-contained HTML file with no build step and made-up names and items, that opens straight in their browser. It must show the parts that will sell the app:
+
+- The scene at rest.
+- Hover: the stocking lifts, scales up, tilts toward the cursor, its neighbours dim, and three product cards rise out of the cuff, with a label like "3 wants / 2 needs".
+- Open: the stocking moves aside and the list panel slides in.
+- The phone layout, which usually needs a different design, like a swipe row of stockings where the centred one lifts.
+
+Draw the art in code: canvas, CSS or SVG. Don't use image files, stock art or AI-generated pictures. A procedural texture, like every knit stitch drawn on a canvas, stays sharp at any size and keeps the scene consistent. Add URL hashes such as `#hot=1` (one stocking hovered) and `#open=1` (a list open), so you can screenshot those states and they can jump straight to them.
+
+Open it for them and ask them to hover, click and try it on a phone. Change it until they say yes clearly. Commit it. From now on the approved mockup is the visual spec, and the build ports it faithfully.
+
+### 4. Write the spec
+
+Write `SPEC.md`, one to two pages:
+
+- The goal in one sentence.
+- Each screen and what it does: locked screen, "Which stocking is yours?", the scene (with "+ Add a stocking" for anyone missing), someone else's list, my own list in edit mode.
+- The data model: `people` (name, position, pattern and colors, the surprise fields), `items` (person, section, title, url, note, price as display text, site name, image url, position), `purchases` (item, bought by), `comments` (list owner, item or null for list notes, author, body, hidden from owner), `comment_likes`.
+- Access, privacy and link previews, as described below.
+- What's out of scope, written down so it doesn't creep back in.
+- "Done means", as a checklist.
+
+Walk them through it in plain language and get a yes before you build.
+
+### 5. Build it
+
+Offer two ways and let them choose:
+
+- **With check-ins.** You build in the order below and show them each piece before moving on.
+- **One run while they're away.** Write a self-contained prompt for a fresh chat in this folder. It says: read SPEC.md and the mockup fully. Never stop to ask; make the sensible call, log it in REPORT.md and keep going. A finished app with a noted gap beats a stalled run. Deploying to Vercel production is approved; don't post, email or message anyone. Use subagents for the link preview module, the Playwright pass and the security review. Finish with the review rounds and "Done means" below. Remind them to keep the computer awake (`caffeinate -dims` on a Mac, plugged in, lid open) and that the run may wait on a permission prompt until they're back.
+
+Build order: scaffold and Supabase schema with the family seeded → port the mockup's renderer and scene → family code and identity → list panel with items and bought → my-list editing → link previews → comments and likes → link preview image (Open Graph) → deploy.
+
+### What's known to work
+
+- **Next.js App Router with TypeScript and plain CSS**, no UI kit. Framework versions move fast, so read the installed version's docs before writing code. Recent Next.js ships them in `node_modules/next/dist/docs/` and renamed middleware to `proxy.ts`.
+- **The browser never talks to Supabase.** Every read and write goes through server routes using the service role key, in a module marked `server-only`. Turn on row level security on every table with no policies, and revoke access from the anon and authenticated roles, so the public key can do nothing.
+- **Family code.** Generate a random 12-character code and keep it in the env var `FAMILY_CODE`. `/join/<code>` sets an httpOnly cookie holding an HMAC of the code, never the code itself, then redirects home. Without the cookie every page shows a styled locked screen ("This list is just for the [name] family. Ask [name] for the link.") with no names or data in its HTML. Every route checks the cookie itself, and the proxy checks it again. Write routes also need a viewer cookie, set when they pick a stocking. Changing `FAMILY_CODE` and redeploying logs everyone out.
+- **Privacy on the server.** When the viewer owns the list, the response contains no purchase data and no hidden comments. Comment counts for the owner only count what they can see. Hiding these in the UI alone is not enough.
+- **No realtime.** Refetch when the window regains focus and every 20 seconds while a list is open.
+- **Link previews.** `POST /api/preview` fetches the page with a browser user agent, a 6-second timeout and redirects followed. Read `og:image`, `og:title`, `og:site_name`, `product:price:amount` and JSON-LD `Product`. If there's no image, fall back to Microlink's free endpoint (`https://api.microlink.io/?url=`, no key, about 50 calls a day). If that fails, build a title from the URL slug, and for Amazon build the image from the product ID. Last resort, the owner uploads a photo or pastes an image link, and items with no image get a styled placeholder. Show the preview before saving, with an editable title and price.
+- **Copy photos at save time.** When the item is saved, copy the image into a public Supabase bucket as an 800px JPEG using `sharp`, so a store changing its image can't break a card. Trim plain white margins so the product fills the card. Copying at save time means abandoned previews leave nothing in the bucket.
+- **Open Graph image** of the scene at rest, so the link previews nicely in iMessage, and `robots: noindex`.
+
+### Rules that will save you time
+
+Each of these cost real time on a build of this exact app.
+
+- **The preview fetcher is a security hole until you lock it down.** It fetches any URL a user pastes. Resolve DNS once, connect to that address and allow only public unicast addresses. A blocklist of private ranges misses 6to4, Teredo, NAT64 and others. Never store an image URL you refused to fetch.
+- **Animate transforms only.** For a smooth hover, batch pointer moves to `requestAnimationFrame` and write one CSS transform per frame. Dim neighbours and grow shadows by fading pre-made copies, not by animating CSS `filter` on big images. Respect `prefers-reduced-motion`. Measure frame times in a real visible browser, because headless runs don't show jank.
+- **Safari drops `backdrop-filter`** when the CSS minifier strips it. Set it inline with the `-webkit-` prefix and check on WebKit.
+- **Start the open animation from the hovered pose**, not the resting one, or it visibly snaps.
+- **Prefetch a list on hover** (or when a stocking is centred on a phone) and show a skeleton, so the panel never slides in empty. Key the cache by viewer, so switching identity never shows a copy prepared for someone else.
+- **Self-host the fonts** so canvas text never renders in a fallback font.
+- **Replace browser `confirm()` dialogs** with inline "Delete this? Yes / Keep".
+- **Upload limits.** Allow only image types, cap the size at 4 MB to match Vercel's limit, and refuse images over about 40 megapixels.
+- **Use a test person** named something like "Test Elf" for all testing, and delete it, its items and its photos before handing over.
+- **Run the server functions in the region next to the database.**
+- Never say something works until you've checked it, and say how you checked.
+
+### Done means
+
+1. `npm run build` passes with no type errors.
+2. A Playwright run against the deployed URL at 1440×900 and iPhone size (390×844, WebKit) covers: the locked screen without the cookie, the join link, picking an identity, hover, opening a list, adding an item from a real product link with its photo showing, marking it bought as someone else, the owner seeing no bought state (check the API response too), and a hidden comment that's missing from the owner's page and API response. Screenshots go in `qa/`.
+3. A security pass: no service key or family code in the client bundle or git history, row level security on, every route returning 401 without the cookie.
+4. Two harsh review rounds after deploy. Each time, a fresh subagent opens the live site at desktop and iPhone sizes, compares it to the mockup screenshots and lists everything that looks worse or broken. Fix, redeploy, repeat once. These rounds found more than twenty visible problems on the original build.
+5. Test data deleted from production.
+6. `REPORT.md` (gitignored) with the live URL, the family join link, which stores gave photos and prices, every decision made on their behalf, and anything skipped.
+
+### Keep a memory for the next chat
+
+Update these after every step, because a chat can end without warning:
+
+- `PLAN.md` holds the build order, with what's done and what's next.
+- `LESSONS.md` is a short list of mistakes that cost time.
+- `REPORT.md` holds the links and decisions.
+
+When a chat is getting long, tell them, and give them a short prompt to paste into a new chat in the same folder.
+
+### 6. Hand it over
+
+Give them:
+
+- the family join link to text, and a warning never to show it in public;
+- how to change the code if it leaks;
+- how a new person adds their own stocking;
+- that free Supabase projects pause after about a week with no visitors, and how to restore one.
+
+Then ask them to test it as two people, as in Part 1, before they send the link.
+</script>
+</main>
+<footer class="foot">
+  <div class="foot__inner">
+    <span>&copy; 2026 Matt Lally</span>
+    <nav aria-label="Social"><a class="icon" href="https://www.instagram.com/lallybuilds/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></nav>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+</body>
+</html>
